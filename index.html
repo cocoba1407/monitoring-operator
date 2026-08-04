@@ -1,24 +1,47 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoring Operator</title>
 
-<meta charset="UTF-8">
-
-<title>Monitoring Operator</title>
-
-<link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>Monitoring Operator Grafis</h1>
+<div class="container">
 
-<div id="app"></div>
+    <header>
+        <h1>MONITORING OPERATOR GRAFIS</h1>
+        <div class="tanggal" id="jam"></div>
+    </header>
+
+    <div class="content">
+
+        <div class="left">
+
+            <div class="total">
+                <span id="totalWO">150</span>
+                <small>Total WO</small>
+            </div>
+
+            <div id="trackArea"></div>
+
+        </div>
+
+        <div class="right">
+
+            <h2>🏆 Ranking Hari Ini</h2>
+
+            <div id="ranking"></div>
+
+        </div>
+
+    </div>
+
+</div>
 
 <script src="script.js"></script>
 
 </body>
-
 </html>

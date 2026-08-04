@@ -1,0 +1,27 @@
+[
+  {
+    "nama": "BOSS",
+    "nilai": 65,
+    "foto": "assets/avatar/img/BOSS.jpg"
+  },
+  {
+    "nama": "COOL",
+    "nilai": 45,
+    "foto": "assets/avatar/img/COOL.jpg"
+  },
+  {
+    "nama": "CRIME",
+    "nilai": 90,
+    "foto": "assets/avatar/img/CRIME.jpg"
+  },
+  {
+    "nama": "MONKEY",
+    "nilai": 80,
+    "foto": "assets/avatar/img/MONKEY.jpg"
+  },
+  {
+    "nama": "RIGHT",
+    "nilai": 30,
+    "foto": "assets/avatar/img/RIGHT.jpg"
+  }
+]
