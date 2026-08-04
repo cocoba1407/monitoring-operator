@@ -73,36 +73,31 @@ font-size:16px;
 }
 
 .track{
-
-height:80px;
-background:white;
-border-radius:15px;
-margin-bottom:25px;
-position:relative;
-
+    position:relative;
+    height:95px;
+    margin-bottom:18px;
 }
 
 .line{
-
-position:absolute;
-top:40px;
-left:40px;
-right:40px;
-height:8px;
-background:#138bc4;
-
+    position:absolute;
+    top:45px;
+    left:40px;
+    width:95%;
+    height:6px;
+    background:#0b88c9;
+    border-radius:20px;
 }
 
 .avatar{
-
-position:absolute;
-top:15px;
-width:50px;
-height:50px;
-border-radius:50%;
-background:#ff5f8a;
-transition:1s;
-
+    position:absolute;
+    top:24px;          /* pusat avatar tepat di garis */
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    border:3px solid white;
+    box-shadow:0 3px 8px rgba(0,0,0,.3);
+    transform:translateX(-50%);
+    z-index:2;
 }
 
 .nama{
@@ -120,4 +115,57 @@ justify-content:space-between;
 padding:12px;
 border-bottom:1px solid #ddd;
 
+}.avatarBox{
+    position:absolute;
+    top:-22px;
+    transform:translateX(-50%);
+}
+
+.avatarBox .avatar{
+    position:relative;
+    left:0 !important;
+}
+
+.bubble{
+    position:absolute;
+    top:-6px;
+    left:34px;
+    background:#fff;
+    border:2px solid #2b6cff;
+    color:#2b6cff;
+    font-weight:bold;
+    padding:4px 10px;
+    border-radius:18px;
+    z-index:3;
+}
+.bubble::after{
+    content:"";
+    position:absolute;
+    left:-8px;
+    top:18px;
+
+    width:0;
+    height:0;
+
+    border-top:8px solid transparent;
+    border-bottom:8px solid transparent;
+    border-right:10px solid white;
+
+    transform:rotate(-25deg);
+}
+
+.bubble::before{
+    content:"";
+    position:absolute;
+    left:-11px;
+    top:17px;
+
+    width:0;
+    height:0;
+
+    border-top:9px solid transparent;
+    border-bottom:9px solid transparent;
+    border-right:12px solid #2b6cff;
+
+    transform:rotate(-25deg);
 }

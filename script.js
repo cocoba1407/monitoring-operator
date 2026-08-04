@@ -42,10 +42,19 @@ area.innerHTML+=`
 
 <div class="line"></div>
 
-<img
-class="avatar"
-src="${op.foto}"
+<div
+class="avatarBox"
 style="left:${op.wo*8}px">
+
+    <img
+    class="avatar"
+    src="${op.foto}">
+
+    <div class="bubble">
+        ${op.wo}
+    </div>
+
+</div>
 
 <div class="nama">
 
